@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f3f5f1">
+<title>数据库复习室 · MySQL</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="bank.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header class="top"><div class="top-inner">
+  <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">DB</span>数据库复习室</a>
+  <nav aria-label="主要导航">
+    <a href="#home" data-nav="home">章节练习</a>
+    <a href="#random" data-nav="random">随机刷题</a>
+    <a href="#review" data-nav="review">错题本</a>
+  </nav>
+</div></header>
+<main id="app"></main>
+<footer class="footer">数据库原理及应用教程 · MySQL 版（微课版）<span>练习记录保存在当前浏览器</span></footer>
+<dialog id="source-dialog">
+  <div class="dialog-head"><div><p class="eyebrow">教材原文</p><h2 id="source-heading"></h2></div><form method="dialog"><button class="icon" aria-label="关闭原文">×</button></form></div>
+  <div class="source-tools"><label class="file-button">选取完整教材 PDF<input id="pdf-file" type="file" accept="application/pdf,.pdf"></label><button id="pdf-prev" hidden>上一页</button><button id="pdf-next" hidden>下一页</button></div>
+  <p id="source-notice" class="small" role="status"></p>
+  <canvas id="source-image" hidden></canvas>
+  <div id="source-text"></div>
+</dialog>
+</body></html>
